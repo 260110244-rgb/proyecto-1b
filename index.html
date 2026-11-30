@@ -63,9 +63,38 @@
     </section>
 
     <!-- Espacio reservado para T04: Metodología -->
+    <!-- Tarea T04: Metodología -->
     <section id="metodologia">
       <h2>Metodología de Trabajo</h2>
-      <p>Pendiente de completar en T04.</p>
+
+      <article>
+        <h3>1. Análisis y Diseño Lógico-Matemático</h3>
+        <p>Se descompusieron los dos requerimientos en variables de entrada, reglas de negocio y salidas esperadas antes de escribir código:</p>
+        <ul>
+          <li><strong>Módulo Financiero-Lógico:</strong> Se definieron las proposiciones atómicas <code>p</code> (estudiante acreditado) y <code>q</code> (equipo de catálogo educativo), construyendo su tabla de verdad para asignar tasas del 0% (<code>p ∧ q</code>), 8% (<code>p ⊕ q</code>) y 16% (<code>¬p ∧ ¬q</code>).</li>
+          <li><strong>Módulo Geométrico-Vectorial:</strong> Se modelaron las coordenadas cartesianas 2D <code>P₁(x₁, y₁)</code> y <code>P₂(x₂, y₂)</code> para calcular los incrementos <code>Δx</code>, <code>Δy</code> y la distancia geodésica mediante el Teorema de Pitágoras.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>2. Programación Modular en Java</h3>
+        <p>La implementación se estructuró de manera independiente en cada carpeta de problema utilizando Java estándar, aplicando validación de entradas por consola, estructuras condicionales para las reglas lógicas y métodos matemáticos (<code>Math.sqrt</code>, <code>Math.pow</code>) para los cálculos vectoriales.</p>
+      </article>
+
+      <article>
+        <h3>3. Pruebas y Verificación</h3>
+        <p>Cada módulo se validó mediante casos de prueba documentados (pruebas de escritorio y ejecución en consola), cubriendo combinaciones completas de valores booleanos en el evaluador de impuestos y distintos cuadrantes/coordenadas en el cálculo vectorial para verificar la precisión de los resultados.</p>
+      </article>
+
+      <article>
+        <h3>4. Flujo de Colaboración con Git y GitHub</h3>
+        <p>El equipo organizó el desarrollo en un repositorio centralizado bajo un flujo de trabajo basado en ramas:</p>
+        <ul>
+          <li><strong>Rama principal (<code>main</code>):</strong> Almacena únicamente versiones estables e integradas del proyecto.</li>
+          <li><strong>Ramas por tarea:</strong> Cada entregable se desarrolla de forma aislada en su propia rama (<code>organizacion/asignaciones</code>, <code>estructura/base</code>, <code>web/planteamiento</code>, <code>web/metodologia</code>, <code>java/problema-1</code>, etc.).</li>
+          <li><strong>Revisión mediante Pull Requests:</strong> Ningún cambio pasa directamente a <code>main</code>; cada avance se somete a revisión por otro integrante del equipo antes de realizar el <em>merge</em>.</li>
+        </ul>
+      </article>
     </section>
 
     <!-- Espacio reservado para T05: Integrantes -->
