@@ -21,10 +21,45 @@
   </header>
 
   <main>
-    <!-- Espacio reservado para T03: Planteamiento -->
+    <!-- Tarea T03: Planteamiento -->
     <section id="planteamiento">
       <h2>Planteamiento del Problema</h2>
-      <p>Pendiente de completar en T03.</p>
+
+      <article>
+        <h3>Título del Proyecto</h3>
+        <p><strong>Programa de Cálculo Geométrico-Vectorial y Evaluador de Impuestos</strong></p>
+      </article>
+
+      <article>
+        <h3>Objetivo General</h3>
+        <p>Desarrollar una aplicación de consola modular en Java que automatice la evaluación de tasas impositivas mediante lógica proposicional y el cálculo de desplazamientos y magnitudes vectoriales en un plano cartesiano 2D, aplicando estructuras de control y buenas prácticas de desarrollo colaborativo.</p>
+      </article>
+
+      <article>
+        <h3>Problemática a Resolver</h3>
+
+        <h4>1. Módulo Financiero-Lógico (Evaluador de Impuestos)</h4>
+        <p>En el comercio electrónico de tecnologías de la información, el costo final de adquisición de equipos informáticos depende de políticas fiscales y esquemas de subsidio educativo. Se requiere automatizar el porcentaje de impuesto aplicable evaluando dos proposiciones atómicas:</p>
+        <ul>
+          <li><strong>p:</strong> "El comprador es estudiante acreditado" (1 = Verdadero, 0 = Falso).</li>
+          <li><strong>q:</strong> "El equipo adquirido es de catálogo educativo" (1 = Verdadero, 0 = Falso).</li>
+        </ul>
+        <p>A partir de estas variables, el sistema aplica tres reglas de negocio:</p>
+        <ul>
+          <li><strong>Exención Total (Tasa 0%):</strong> Aplica únicamente cuando el comprador es estudiante <strong>Y</strong> el equipo es de catálogo educativo (<code>p ∧ q</code>).</li>
+          <li><strong>Impuesto Subvencionado (Tasa 8%):</strong> Aplica cuando se cumple exactamente una de las dos condiciones, pero no ambas al mismo tiempo (<code>p ⊕ q</code>).</li>
+          <li><strong>Impuesto General Estándar (Tasa 16%):</strong> Aplica cuando el comprador <strong>NO</strong> es estudiante <strong>Y</strong> el equipo <strong>NO</strong> es educativo (<code>¬p ∧ ¬q</code>).</li>
+        </ul>
+
+        <h4>2. Módulo Geométrico-Vectorial</h4>
+        <p>En el procesamiento de gráficos por computadora y modelado de redes en las TIC, el desplazamiento de elementos en pantalla o la distancia física entre dos nodos de red se representa mediante coordenadas en un plano cartesiano 2D.</p>
+        <p>Dados un punto inicial <strong>P₁(x₁, y₁)</strong> y un punto final <strong>P₂(x₂, y₂)</strong>, el módulo debe calcular:</p>
+        <ul>
+          <li><strong>Incremento en el eje X:</strong> <code>Δx = x₂ - x₁</code></li>
+          <li><strong>Incremento en el eje Y:</strong> <code>Δy = y₂ - y₁</code></li>
+          <li><strong>Magnitud del vector resultante (distancia):</strong> <code>d = √((Δx)² + (Δy)²)</code>, aplicando el Teorema de Pitágoras.</li>
+        </ul>
+      </article>
     </section>
 
     <!-- Espacio reservado para T04: Metodología -->
