@@ -20,11 +20,11 @@
 | T09 | `java/problema-2` | Agregar solución Java del problema 2 con comentarios y comprobar compilación/ejecución. | T02 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSosma03` | Completado | [https://github.com/260110244-rgb/proyecto-1b/pull/8](https://github.com/260110244-rgb/proyecto-1b/pull/8) |
 | T10 | `docs/problema-2` | Completar `README.md` del problema 2 con ejemplo e instrucciones reales de ejecución. | T09 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSosma03` | Completado | [https://github.com/260110244-rgb/proyecto-1b/pull/9](https://github.com/260110244-rgb/proyecto-1b/pull/9) |
 | T11 | `pruebas/problema-2` | Calcular y ejecutar 10 casos del problema 2; registrar resultados y corregir si corresponde. | T09 | Nombre | `usuario` | `revisor` | Completado | [https://github.com/260110244-rgb/proyecto-1b/pull/10](https://github.com/260110244-rgb/proyecto-1b/pull/10) |
-| T12 | `web/resultados` | Integrar análisis de resultados y conclusión en `index.html`. | T08, T11 | Nombre | `usuario` | `revisor` | Pendiente | — |
-| T13 | `publicacion/pages` | Publicar en GitHub Pages y actualizar enlace en `TAREAS.md`. | T05, T12 | Nombre | `usuario` | `revisor` | Pendiente | — |
-| T14 | `docs/readme-principal` | Actualizar `README.md` raíz con resumen del proyecto, estructura y enlaces finales. | T13 | Nombre | `usuario` | `revisor` | Pendiente | — |
-| T15 | `revision/integridad` | Verificar rutas, compilación Java, enlaces y ortografía en todo el repositorio. | T14 | Nombre | `usuario` | `revisor` | Pendiente | — |
-| T16 | `entrega/final` | Validar entregables finales y cerrar registro en `TAREAS.md`. | T15 | Nombre | `usuario` | `revisor` | Pendiente | — |
+| T12 | `web/resultados` | Integrar análisis de resultados y conclusión en `index.html`. | T08, T11 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSoma03` | Completado |
+| T13 | `publicacion/pages` | Publicar en GitHub Pages y actualizar enlace en `TAREAS.md`. | T05, T12 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSoma03` | Completado | 
+| T14 | `docs/readme-principal` | Actualizar `README.md` raíz con resumen del proyecto, estructura y enlaces finales. | T13 | Sotuyo Mata Oswaldo | `OswaldoSoma03` | `260110244-rgb` | Completado | 
+| T15 | `revision/integridad` | Verificar rutas, compilación Java, enlaces y ortografía en todo el repositorio. | T14 | Reyes León Luis Antonio | `260110690-alt` | `2601106990.alt` | Completado |
+| T16 | `entrega/final` | Validar entregables finales y cerrar registro en `TAREAS.md`. | T15 | Sotuyo Mata Oswaldo | `OswaldoSoma03` | `OswaldoSoma03` | Completado | 
 ## Datos adicionales
 - **Responsable de publicación:** `Oswaldo Sotuyaço Mata`
 - **Distribución de turnos de la exposición (12 minutos):**
