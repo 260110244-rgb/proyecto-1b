@@ -1,6 +1,165 @@
-/* Hoja de estilos del Proyecto Integrador 1B - Se completará en T13 */
+/* Hoja de estilos del Proyecto Integrador 1B */
+:root {
+  color-scheme: light;
+  --color-principal: #174a73;
+  --color-secundario: #eaf2f8;
+  --color-texto: #263746;
+  --color-borde: #d7e1e8;
+  --sombra-suave: 0 4px 14px rgba(24, 55, 78, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
+  background: #f4f7fa;
+  color: var(--color-texto);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  padding: 2rem 1.25rem 1.5rem;
+  background: var(--color-principal);
+  color: #fff;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+main {
+  width: min(100% - 2rem, 1000px);
+  margin: 2rem auto;
+}
+
+section {
+  margin-bottom: 2rem;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--sombra-suave);
+  scroll-margin-top: 1rem;
+}
+
+section h2 {
+  margin-top: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-secundario);
+  color: var(--color-principal);
+}
+
+article {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid #78a8c9;
+  border-radius: 0 8px 8px 0;
+  background: #f8fafc;
+}
+
+article:last-child {
+  margin-bottom: 0;
+}
+
+h3,
+h4 {
+  color: var(--color-principal);
+}
+
+article h3:first-child {
+  margin-top: 0;
+}
+
+code {
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background: var(--color-secundario);
+  color: #173c58;
+}
+
+a {
+  color: #17669b;
+  overflow-wrap: anywhere;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  border: 1px solid var(--color-borde);
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background: var(--color-secundario);
+  color: var(--color-principal);
+}
+
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+td img {
+  display: block;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+footer {
+  padding: 1rem;
+  background: #e7eef4;
+  color: #465968;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  section#integrantes {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 650px;
+  }
 }
