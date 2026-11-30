@@ -3,8 +3,7 @@
 - **Equipo:** Equipo 1 "B" - Ingeniería en TIC (ITSOEH)
 - **Título del proyecto:** Programa de Cálculo Geométrico-Vectorial y Evaluador de Impuestos
 - **URL del repositorio:** https://github.com/260110244-rgb/proyecto-1b
-- **URL de la página del proyecto:** Pendiente (se habilitará tras integrar T13)
-
+- **URL de la página del proyecto:** Pendiente https://260110244-rgb.github.io/proyecto-1b/
 ## Tabla de tareas
 
 | ID | Rama | Tarea y entregable | Depende de | Responsable | Usuario GitHub | Revisor | Estado | Enlace al PR |
@@ -26,7 +25,7 @@
 | T15 | `revision/integridad` | Verificar rutas, compilación Java, enlaces y ortografía en todo el repositorio. | T14 | Reyes León Luis Antonio | `260110690-alt` | `2601106990.alt` | Completado |
 | T16 | `entrega/final` | Validar entregables finales y cerrar registro en `TAREAS.md`. | T15 | Sotuyo Mata Oswaldo | `OswaldoSoma03` | `OswaldoSoma03` | Completado | 
 ## Datos adicionales
-- **Responsable de publicación:** `Oswaldo Sotuyaço Mata`
+- **Responsable de publicación:** `Luis Fernando Cruz Ballesteros`
 - **Distribución de turnos de la exposición (12 minutos):**
   1. Introducción y planteamiento (2 min): Nombre
   2. Metodología y organización (2 min): Nombre
