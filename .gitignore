@@ -1,0 +1,9 @@
+# Archivos compilados de Java
+*.class
+*.jar
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
