@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Proyecto Integrador 1B</title>
+  <title>Programa de Cálculo Geométrico-Vectorial y Evaluador de Impuestos | Proyecto Integrador 1B</title>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
   <header>
-    <h1>Proyecto Integrador 1B</h1>
+    <h1>Programa de Cálculo Geométrico-Vectorial y Evaluador de Impuestos</h1>
     <nav>
       <ul>
         <li><a href="#planteamiento">Planteamiento</a></li>
@@ -62,84 +62,95 @@
       </article>
     </section>
 
-    <!-- Espacio reservado para T04: Metodología -->
-    <!-- Tarea T04: Metodología -->
+    <!-- Tarea T04: Metodología de las 6D -->
     <section id="metodologia">
-      <h2>Metodología de Trabajo</h2>
+      <h2>Metodología de las 6D</h2>
 
       <article>
-        <h3>1. Análisis y Diseño Lógico-Matemático</h3>
-        <p>Se descompusieron los dos requerimientos en variables de entrada, reglas de negocio y salidas esperadas antes de escribir código:</p>
-        <ul>
-          <li><strong>Módulo Financiero-Lógico:</strong> Se definieron las proposiciones atómicas <code>p</code> (estudiante acreditado) y <code>q</code> (equipo de catálogo educativo), construyendo su tabla de verdad para asignar tasas del 0% (<code>p ∧ q</code>), 8% (<code>p ⊕ q</code>) y 16% (<code>¬p ∧ ¬q</code>).</li>
-          <li><strong>Módulo Geométrico-Vectorial:</strong> Se modelaron las coordenadas cartesianas 2D <code>P₁(x₁, y₁)</code> y <code>P₂(x₂, y₂)</code> para calcular los incrementos <code>Δx</code>, <code>Δy</code> y la distancia geodésica mediante el Teorema de Pitágoras.</li>
-        </ul>
+        <h3>1. Definir</h3>
+        <p>Se identificaron los dos problemas, sus entradas y salidas. Para el módulo de impuestos se definieron las proposiciones <code>p</code> (comprador estudiante) y <code>q</code> (equipo de catálogo educativo), junto con las tasas indicadas en el planteamiento. Para el módulo vectorial se definieron las coordenadas de los puntos inicial y final.</p>
       </article>
 
       <article>
-        <h3>2. Programación Modular en Java</h3>
-        <p>La implementación se estructuró de manera independiente en cada carpeta de problema utilizando Java estándar, aplicando validación de entradas por consola, estructuras condicionales para las reglas lógicas y métodos matemáticos (<code>Math.sqrt</code>, <code>Math.pow</code>) para los cálculos vectoriales.</p>
+        <h3>2. Diseñar</h3>
+        <p>Se organizaron las reglas y cálculos antes de programar: la tasa se determina con las combinaciones de <code>p</code> y <code>q</code>; los incrementos vectoriales se obtienen restando las coordenadas correspondientes y la distancia se calcula con el Teorema de Pitágoras.</p>
       </article>
 
       <article>
-        <h3>3. Pruebas y Verificación</h3>
-        <p>Cada módulo se validó mediante casos de prueba documentados (pruebas de escritorio y ejecución en consola), cubriendo combinaciones completas de valores booleanos en el evaluador de impuestos y distintos cuadrantes/coordenadas en el cálculo vectorial para verificar la precisión de los resultados.</p>
+        <h3>3. Desarrollar</h3>
+        <p>Se implementaron dos programas independientes en Java: <a href="problemas/problema-1/src/Problema1.java"><code>Problema1.java</code></a> calcula los incrementos y la magnitud del vector, y <a href="problemas/problema-2/src/Problema2.java"><code>Problema2.java</code></a> calcula el impuesto y el total a pagar a partir del monto y las proposiciones.</p>
       </article>
 
       <article>
-        <h3>4. Flujo de Colaboración con Git y GitHub</h3>
-        <p>El equipo organizó el desarrollo en un repositorio centralizado bajo un flujo de trabajo basado en ramas:</p>
-        <ul>
-          <li><strong>Rama principal (<code>main</code>):</strong> Almacena únicamente versiones estables e integradas del proyecto.</li>
-          <li><strong>Ramas por tarea:</strong> Cada entregable se desarrolla de forma aislada en su propia rama (<code>organizacion/asignaciones</code>, <code>estructura/base</code>, <code>web/planteamiento</code>, <code>web/metodologia</code>, <code>java/problema-1</code>, etc.).</li>
-          <li><strong>Revisión mediante Pull Requests:</strong> Ningún cambio pasa directamente a <code>main</code>; cada avance se somete a revisión por otro integrante del equipo antes de realizar el <em>merge</em>.</li>
-        </ul>
+        <h3>4. Depurar</h3>
+        <p>Se compilaron y ejecutaron los programas con datos de ejemplo. Además, se prepararon diez casos manuales por problema para revisar valores habituales, límites y situaciones especiales. Las pruebas del problema 2 deben alinearse con las entradas y reglas que realmente utiliza el programa antes de considerar completa su validación.</p>
+      </article>
+
+      <article>
+        <h3>5. Documentar</h3>
+        <p>Se registraron la descripción de cada problema, las instrucciones de ejecución y los casos de prueba en sus respectivos archivos README y tablas de pruebas. El equipo también lleva el seguimiento de responsables y revisiones en <a href="TAREAS.md">TAREAS.md</a>.</p>
+      </article>
+
+      <article>
+        <h3>6. Desplegar</h3>
+        <p>Los cambios se organizan por tareas en ramas y se integran a <code>main</code> mediante Pull Requests revisados por otro integrante. La publicación del sitio del proyecto en GitHub Pages está pendiente; su URL se agregará cuando se habilite.</p>
       </article>
     </section>
 
     <!-- Espacio reservado para T05: Integrantes -->
-<section id="integrantes">
-  <h2>Integrantes del Equipo</h2>
-  <table>
-    <thead>
-      <tr>
-        <th>Fotografía Formal</th>
-        <th>Nombre Completo</th>
-        <th>Matrícula</th>
-        <th>Correo Institucional</th>
-        <th>Página Personal (GitHub Pages)</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><img src="img/integrantes/Luis.jpeg" alt="Fotografía de Luis Fernando Cruz Ballesteros" width="75" height="75"></td>
-        <td>Luis Fernando Cruz Ballesteros</td>
-        <td>260110244</td>
-        <td><a href="mailto:260110244@itsoeh.edu.mx">260110244@itsoeh.edu.mx</a></td>
-        <td><a href="https://260110244-rgb.github.io/" target="_blank">https://260110244-rgb.github.io/Luis-F/</a></td>
-      </tr>
-      <tr>
-        <td><img src="img/integrantes/oswaldo.jpeg" alt="Fotografía Integrante 2" width="75" height="75"></td>
-        <td>Oswaldo Sotuyo Mata</td>
-        <td>260110596</td>
-        <td><a href="mailto:matricula2@itsoeh.edu.mx">260110596@itsoeh.edu.mx</a></td>
-        <td><a href="https://usuario2.github.io/" target="_blank">https://oswaldososma03.github.io/ProyectoComunista/</a></td>
-      </tr>
-      <tr>
-        <td><img src="img/integrantes/LuisAntonio.jpeg" alt="Fotografía Integrante 3" width="75" height="75"></td>
-        <td>Luis Antonio Reyes León </td>
-        <td>260110690</td>
-        <td><a href="mailto:matricula3@itsoeh.edu.mx">260110690@itsoeh.edu.mx</a></td>
-        <td><a href="https://usuario3.github.io/" target="_blank">https://260110690-alt.github.io/Mi-_Pagina_LuisAntonio/</a></td>
-      </tr>
-    </tbody>
-  </table>
-</section>
+    <section id="integrantes">
+      <h2>Integrantes del Equipo</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Fotografía formal</th>
+            <th>Nombre completo</th>
+            <th>Matrícula</th>
+            <th>Correo institucional</th>
+            <th>Página personal (GitHub Pages)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="img/integrantes/Luis.jpeg" alt="Fotografía de Luis Fernando Cruz Ballesteros" width="75" height="75"></td>
+            <td>Luis Fernando Cruz Ballesteros</td>
+            <td>260110244</td>
+            <td><a href="mailto:260110244@itsoeh.edu.mx">260110244@itsoeh.edu.mx</a></td>
+            <td><a href="https://260110244-rgb.github.io/Luis-F/" target="_blank" rel="noopener noreferrer">Visitar página personal</a></td>
+          </tr>
+          <tr>
+            <td><img src="img/integrantes/Oswaldo.jpeg" alt="Fotografía de Oswaldo Sotuyo Mata" width="75" height="75"></td>
+            <td>Oswaldo Sotuyo Mata</td>
+            <td>260110596</td>
+            <td><a href="mailto:260110596@itsoeh.edu.mx">260110596@itsoeh.edu.mx</a></td>
+            <td><a href="https://oswaldososma03.github.io/ProyectoComunista/" target="_blank" rel="noopener noreferrer">Visitar página personal</a></td>
+          </tr>
+          <tr>
+            <td><img src="img/integrantes/LuisAntonio.jpeg" alt="Fotografía de Luis Antonio Reyes León" width="75" height="75"></td>
+            <td>Luis Antonio Reyes León</td>
+            <td>260110690</td>
+            <td><a href="mailto:260110690@itsoeh.edu.mx">260110690@itsoeh.edu.mx</a></td>
+            <td><a href="https://260110690-alt.github.io/Mi-_Pagina_LuisAntonio/" target="_blank" rel="noopener noreferrer">Visitar página personal</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
 
-    <!-- Espacio reservado para T12: Resultados -->
     <section id="resultados">
       <h2>Análisis de Resultados y Conclusión</h2>
-      <p>Pendiente de completar en T12.</p>
+      <article>
+        <h3>Análisis de resultados</h3>
+        <p>Los archivos de pruebas registran diez casos aprobados para cada problema. En el módulo geométrico se consideran puntos idénticos, desplazamientos horizontales y verticales, coordenadas negativas y decimales. En una ejecución de ejemplo, de P₁(2, 3) a P₂(5, 7), se obtuvieron Δx = 3, Δy = 4 y una distancia de 5.</p>
+        <p>Para el evaluador de impuestos, una ejecución de ejemplo con un monto de 1000, p = 1 y q = 0 produjo una tasa de 8%, un impuesto de 80 y un total de 1080. Sin embargo, la tabla de pruebas describe tasas por rangos del monto, mientras que el código determina la tasa usando p y q. Por ello, sus diez resultados reportados requieren cotejarse nuevamente con las entradas y reglas implementadas antes de confirmar que todos los casos están verificados.</p>
+      </article>
+      <article>
+        <h3>Dificultades y limitaciones</h3>
+        <p>La principal dificultad pendiente es mantener consistentes el enunciado, el programa y los casos de prueba del evaluador de impuestos. Los programas funcionan por consola y dependen de que se ingresen datos en el formato solicitado; además, las pruebas documentadas deben registrar claramente las entradas completas, el cálculo manual, el resultado esperado y el obtenido.</p>
+      </article>
+      <article>
+        <h3>Conclusión</h3>
+        <p>Los programas implementan los cálculos geométricos y la evaluación de impuestos planteados para el proyecto, y las ejecuciones de ejemplo muestran los resultados esperados para esos datos. La evidencia disponible todavía no permite concluir que la validación del evaluador de impuestos esté completa: primero deben coincidir sus reglas con las pruebas y volver a verificarse los diez casos. Después de esa corrección y de publicar la página, el equipo podrá confirmar el cumplimiento integral del objetivo.</p>
+      </article>
     </section>
   </main>
 
