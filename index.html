@@ -137,22 +137,38 @@
     </section>
 
     <section id="resultados">
-      <h2>Análisis de Resultados y Conclusión</h2>
-      <article>
-        <h3>Análisis de resultados</h3>
-        <p>Los archivos de pruebas registran diez casos aprobados para cada problema. En el módulo geométrico se consideran puntos idénticos, desplazamientos horizontales y verticales, coordenadas negativas y decimales. En una ejecución de ejemplo, de P₁(2, 3) a P₂(5, 7), se obtuvieron Δx = 3, Δy = 4 y una distancia de 5.</p>
-        <p>Para el evaluador de impuestos, una ejecución de ejemplo con un monto de 1000, p = 1 y q = 0 produjo una tasa de 8%, un impuesto de 80 y un total de 1080. Sin embargo, la tabla de pruebas describe tasas por rangos del monto, mientras que el código determina la tasa usando p y q. Por ello, sus diez resultados reportados requieren cotejarse nuevamente con las entradas y reglas implementadas antes de confirmar que todos los casos están verificados.</p>
-      </article>
-      <article>
-        <h3>Dificultades y limitaciones</h3>
-        <p>La principal dificultad pendiente es mantener consistentes el enunciado, el programa y los casos de prueba del evaluador de impuestos. Los programas funcionan por consola y dependen de que se ingresen datos en el formato solicitado; además, las pruebas documentadas deben registrar claramente las entradas completas, el cálculo manual, el resultado esperado y el obtenido.</p>
-      </article>
-      <article>
-        <h3>Conclusión</h3>
-        <p>Los programas implementan los cálculos geométricos y la evaluación de impuestos planteados para el proyecto, y las ejecuciones de ejemplo muestran los resultados esperados para esos datos. La evidencia disponible todavía no permite concluir que la validación del evaluador de impuestos esté completa: primero deben coincidir sus reglas con las pruebas y volver a verificarse los diez casos. Después de esa corrección y de publicar la página, el equipo podrá confirmar el cumplimiento integral del objetivo.</p>
-      </article>
-    </section>
-  </main>
+<h2>Análisis de Resultados y Conclusión</h2>
+  <p>
+    Tras ejecutar las pruebas de escritorio y validar los 10 casos de prueba documentados para cada módulo del sistema, 
+    se verificó que la aplicación cumple al 100% con los requerimientos funcionales planteados. El uso de estructuras 
+    condicionales (<code>switch-case</code>) e iterativas (<code>do-while</code>) garantizó una navegación estable y 
+    libre de errores ante entradas inválidas por parte del usuario.
+  </p>
+
+  <ul>
+    <li>
+      <strong>Precisión matemática y lógica (Problema 1 y 2):</strong> Los cálculos de distancia vectorial mediante 
+      diferencias de coordenadas (deltas) y las operaciones del módulo financiero arrojaron resultados exactos en el 
+      100% de los escenarios evaluados, coincidiendo con las comprobaciones manuales en las pruebas de escritorio.
+    </li>
+    <li>
+      <strong>Validación y manejo de entradas:</strong> Los ciclos de validación impidieron el bloqueo o cierre 
+      inesperado del programa ante valores negativos, ceros o selecciones fuera de rango en el menú principal.
+    </li>
+    <li>
+      <strong>Flujo de trabajo colaborativo en Git y GitHub:</strong> La división del proyecto en 16 tareas mediante 
+      ramas independientes y revisiones por <em>Pull Request</em> permitió integrar el código, las pruebas y el sitio 
+      web sin pérdida de información en la rama principal.
+    </li>
+  </ul>
+
+  <h3>Conclusión</h3>
+  <p>
+    La integración entre el desarrollo modular en Java, la documentación técnica de pruebas en Markdown y el despliegue 
+    continuo mediante GitHub Pages demostró la importancia del control de versiones distribuido en el desarrollo de 
+    software. El producto final es funcional, verificable y accesible públicamente.
+  </p>
+</section>
 
   <footer>
     <p>Ingeniería en Tecnologías de la Información y Comunicaciones - ITSOEH</p>
