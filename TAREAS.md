@@ -21,14 +21,14 @@
 | T11 | `pruebas/problema-2` | Calcular y ejecutar 10 casos del problema 2; registrar resultados y corregir si corresponde. | T09 | Luis Fernando Cruz Ballesteros | `260110244-rgb` | `OswaldoSosma03` | Completado | [https://github.com/260110244-rgb/proyecto-1b/pull/10](https://github.com/260110244-rgb/proyecto-1b/pull/10) |
 | T12 | `web/resultados` | Integrar análisis de resultados y conclusión en `index.html`. | T08, T11 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSoma03` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/12
 | T13 | `publicacion/pages` | Publicar en GitHub Pages y actualizar enlace en `TAREAS.md`. | T05, T12 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSoma03` | Completado | https://github.com/260110244-rgb/proyecto-1b/pull/14
-| T14 | `docs/readme-principal` | Actualizar `README.md` raíz con resumen del proyecto, estructura y enlaces finales. | T13 | Sotuyo Mata Oswaldo | `OswaldoSoma03` | `260110244-rgb` | Completado | https://github.com/260110244-rgb/proyecto-1b/pull/13
+| T14 | `docs/readme-principal` | Actualizar `README.md` raíz con resumen del proyecto, estructura y enlaces finales. | T13 | Luis Antinio Reyes León | `260110690-alt` | `260110244-rgb` | Completado | https://github.com/260110244-rgb/proyecto-1b/pull/13
 | T15 | `revision/integridad` | Verificar rutas, compilación Java, enlaces y ortografía en todo el repositorio. | T14 | Reyes León Luis Antonio | `260110690-alt` | `2601106990.alt` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/15
 | T16 | `entrega/final` | Validar entregables finales y cerrar registro en `TAREAS.md`. | T15 | Sotuyo Mata Oswaldo | `OswaldoSoma03` | `OswaldoSoma03` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/16 
 ## Datos adicionales
 - **Responsable de publicación:** `Luis Fernando Cruz Ballesteros`
 - **Distribución de turnos de la exposición (12 minutos):**
-  1. Introducción y planteamiento (2 min): Nombre
-  2. Metodología y organización (2 min): Nombre
-  3. Problema 1 - código y pruebas (3 min): Nombre
-  4. Problema 2 - código y pruebas (3 min): Nombre
-  5. Análisis de resultados y conclusión (2 min): Nombre
+  1. Introducción y planteamiento (2 min): Luis Fernando Cruz Ballesteros
+  2. Metodología y organización (2 min): Oswaldo sotuyo mata 
+  3. Problema 1 - código y pruebas (3 min): Luis Antonio Reyes Leon
+  4. Problema 2 - código y pruebas (3 min): Luis Fernando Cruz Ballesteros
+  5. Análisis de resultados y conclusión (2 min): Luis Antonio Reyes León

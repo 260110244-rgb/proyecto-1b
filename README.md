@@ -6,7 +6,7 @@ El proyecto reúne dos programas de consola desarrollados en Java: un módulo ge
 
 **Repositorio:** [260110244-rgb/proyecto-1b](https://github.com/260110244-rgb/proyecto-1b)
 
-**Página del proyecto:** pendiente de publicación en GitHub Pages. Mientras tanto, consulta el [archivo de la página web](index.html) y el estado de publicación en [TAREAS.md](TAREAS.md).
+**Página del proyecto:** https://260110244-rgb.github.io/proyecto-1b/ .  consulta el [archivo de la página web](index.html) y el estado de publicación en [TAREAS.md](TAREAS.md).
 
 ## Integrantes
 
@@ -56,5 +56,4 @@ El proyecto reúne dos programas de consola desarrollados en Java: un módulo ge
 ├── README.md                    # Resumen y enlaces a los entregables
 └── TAREAS.md                    # Asignaciones y seguimiento del trabajo
 ```
-
-Consulta [TAREAS.md](TAREAS.md) para ver el estado de cada actividad, sus responsables, revisores y evidencias de Pull Request.
+.
