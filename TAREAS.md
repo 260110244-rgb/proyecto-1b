@@ -20,9 +20,9 @@
 | T10 | `docs/problema-2` | Completar `README.md` del problema 2 con ejemplo e instrucciones reales de ejecución. | T09 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSosma03` | Completado | [https://github.com/260110244-rgb/proyecto-1b/pull/9](https://github.com/260110244-rgb/proyecto-1b/pull/9) |
 | T11 | `pruebas/problema-2` | Calcular y ejecutar 10 casos del problema 2; registrar resultados y corregir si corresponde. | T09 | Luis Fernando Cruz Ballesteros | `260110244-rgb` | `OswaldoSosma03` | Completado | [https://github.com/260110244-rgb/proyecto-1b/pull/10](https://github.com/260110244-rgb/proyecto-1b/pull/10) |
 | T12 | `web/resultados` | Integrar análisis de resultados y conclusión en `index.html`. | T08, T11 | Luis Antonio Reyes Leon | `260110690-alt` | `OswaldoSoma03` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/19
-| T13 | `publicacion/pages` | Publicar en GitHub Pages y actualizar enlace en `TAREAS.md`. | T05, T12 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSoma03` | Completado | https://github.com/260110244-rgb/proyecto-1b/pull/14
-| T14 | `docs/readme-principal` | Actualizar `README.md` raíz con resumen del proyecto, estructura y enlaces finales. | T13 | Luis Antinio Reyes León | `260110690-alt` | `260110244-rgb` | Completado | https://github.com/260110244-rgb/proyecto-1b/pull/13
-| T15 | `revision/integridad` | Verificar rutas, compilación Java, enlaces y ortografía en todo el repositorio. | T14 | Reyes León Luis Antonio | `260110690-alt` | `2601106990.alt` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/15
+| T13 | `publicacion/pages` | Completar css/estilos.css y revisar enlaces e imágenes. | T05, T12 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSoma03` | Completado | https://github.com/260110244-rgb/proyecto-1b/pull/14
+| T14 | `docs/readme-principal` | Presentación final | T13 | Luis Antinio Reyes León | `260110690-alt` | `260110244-rgb` | Completado | https://github.com/260110244-rgb/proyecto-1b/pull/13
+| T15 | `revision/integridad` | Completar README.md raíz con resumen y enlaces | T14 | Reyes León Luis Antonio | `260110690-alt` | `2601106990.alt` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/15
 | T16 | `entrega/final` | Validar entregables finales y cerrar registro en `TAREAS.md`. | T15 | Sotuyo Mata Oswaldo | `OswaldoSoma03` | `OswaldoSoma03` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/16 
 ## Datos adicionales
 - **Responsable de publicación:** `Luis Fernando Cruz Ballesteros`
