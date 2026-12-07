@@ -22,7 +22,7 @@
 | T12 | `web/resultados` | Integrar análisis de resultados y conclusión en `index.html`. | T08, T11 | Luis Antonio Reyes Leon | `260110690-alt` | `OswaldoSoma03` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/19
 | T13 | `publicacion/pages` | Completar css/estilos.css y revisar enlaces e imágenes. | T05, T12 | Cruz Ballesteros Luis Fernando | `260110244-rgb` | `OswaldoSoma03` | Completado | https://github.com/260110244-rgb/proyecto-1b/pull/14
 | T14 | `docs/readme-principal` | Presentación final | T13 | Luis Antinio Reyes León | `260110690-alt` | `260110244-rgb` | Completado | https://github.com/260110244-rgb/proyecto-1b/pull/13
-| T15 | `revision/integridad` | Completar README.md raíz con resumen y enlaces | T14 | Reyes León Luis Antonio | `260110690-alt` | `2601106990.alt` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/15
+| T15 | `revision/integridad` | Agregar portada del repositorio y acabar readme | T14 | Reyes León Luis Antonio | `260110690-alt` | `2601106990.alt` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/15
 | T16 | `entrega/final` | Validar entregables finales y cerrar registro en `TAREAS.md`. | T15 | Sotuyo Mata Oswaldo | `OswaldoSoma03` | `OswaldoSoma03` | Completado |https://github.com/260110244-rgb/proyecto-1b/pull/16 
 ## Datos adicionales
 - **Responsable de publicación:** `Luis Fernando Cruz Ballesteros`
